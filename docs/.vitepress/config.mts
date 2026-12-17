@@ -3,25 +3,25 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "System Design Journey",
-  description: "My 12-week system design journey, learning in public.",
+  description: "My system design journey, learning in public.",
   base: '/system-design-journey/',
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Framework', link: '/framework' }
+      { text: 'Introduction', link: '/introduction' }
     ],
 
     sidebar: [
       {
         text: 'Start here',
         items: [
-          { text: 'The answer framework', link: '/framework' }
+          { text: 'Introduction', link: '/introduction' }
         ]
       },
       {
-        text: 'Weeks',
+        text: 'Chapters',
         items: [
-          { text: 'Week 1: framework', link: '/framework' }
+          { text: 'Chapter 1: The framework', link: '/framework' }
         ]
       }
     ],

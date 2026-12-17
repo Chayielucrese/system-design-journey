@@ -3,7 +3,7 @@ title: "Part 1: Answering the Framework"
 description: "My notes on the first phase of system design: requirements, estimation, API, data model, components and bottlenecks."
 ---
 
-# Part 1: Answering the Framework
+# Chapter 1: Answering the Framework
 
 ::: info Learning in public
 I'm early in my system design journey, so this is my current understanding. I expect to revisit and correct parts of it as I learn more.
